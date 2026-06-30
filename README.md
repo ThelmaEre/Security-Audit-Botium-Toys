@@ -13,13 +13,13 @@ This project contains a full security audit conducted for Botium Toys, a fiction
 
 ## Project Files
 **File	Description**
-- **Botium Toys: Scope, goals and risk assessment report** - A Report (provided by Google cybersecurity course) with information on Botium Toy's current assets, risk assessment, and the controls and compliance practices they currently have in place.
-- **Controls and Compliance checklist** -	Full security audit (completed by me) assessing Botium Toy's controls and complaince against relevant standards, and my recommendations to improve the company's security posture and protect sensitive data.
+- **Botium Toys Scope, goals and risk assessment report** - A Report (provided by Google cybersecurity course) with information on Botium Toy's current assets, risk assessment, and the controls and compliance practices they currently have in place.
+- **Botium Toys Controls and Compliance checklist** -	Full security audit (completed by me) assessing Botium Toy's controls and complaince against relevant standards, and my recommendations to improve the company's security posture and protect sensitive data.
 
 
 # Key Findings 
 - Insufficient access control policies
-- Gaps in compliance with PCI DSS and EU GDPR
+- Gaps in compliance with [PCI DSS](https://en.wikipedia.org/wiki/Payment_Card_Industry_Data_Security_Standard) and [EU GDPR](https://gdpr.eu/what-is-gdpr/)
 - Need for Intrusion Detection System (IDS)
 - (Full details are in the PDF.)
 
